@@ -1,0 +1,21 @@
+{
+  "name": "codex-conversation-cli",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "codex-conversations": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "effect": "4.0.0-beta.31"
+  },
+  "devDependencies": {
+    "@types/node": "25.4.0",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}
